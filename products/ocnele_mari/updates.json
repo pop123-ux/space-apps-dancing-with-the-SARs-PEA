@@ -1,21 +1,49 @@
 {
- "checked": "2026-11-15T08:40:42+00:00",
+ "checked": "2026-11-23T18:06:06+00:00",
  "s1": {
   "029A": {
    "last_fitted": "20261110",
-   "new": [],
-   "granules": []
-  },
-  "007D": {
-   "last_fitted": "20261109",
    "new": [
-    "20261115"
+    "20261116",
+    "20261122"
    ],
    "granules": [
-    "S1_013694_IW2_20261115T042923_VV_25CC-BURST"
+    "S1_060407_IW2_20261116T161650_VV_5061-BURST",
+    "S1_060407_IW2_20261122T161637_VV_1937-BURST"
+   ]
+  },
+  "007D": {
+   "last_fitted": "20261115",
+   "new": [
+    "20261121"
+   ],
+   "granules": [
+    "S1_013694_IW2_20261121T042910_VV_2A00-BURST"
    ]
   }
  },
- "nisar": [],
- "summary": "1 new acquisitions since the fits: Sentinel-1 007D: 1 (after 20261109). Not fitted yet."
+ "nisar": [
+  {
+   "track": "094D",
+   "ref": "20261018",
+   "sec": "20261030",
+   "granule": "NISAR_L2_PR_GUNW_033_094_D_066_034_2000_SH_20261018T172822_20261018T172857_20261030T172822_20261030T172857_P05036_N_F_J_001",
+   "collection": "NISAR_L2_GUNW_V1"
+  },
+  {
+   "track": "094D",
+   "ref": "20261030",
+   "sec": "20261111",
+   "granule": "NISAR_L2_PR_GUNW_034_094_D_066_035_2000_SH_20261030T172822_20261030T172857_20261111T172823_20261111T172858_P05036_N_F_J_001",
+   "collection": "NISAR_L2_GUNW_V1"
+  },
+  {
+   "track": "129A",
+   "ref": "20261021",
+   "sec": "20261102",
+   "granule": "NISAR_L2_PR_GUNW_033_129_A_024_034_2000_SH_20261021T032013_20261021T032048_20261102T032013_20261102T032048_P05036_N_F_J_001",
+   "collection": "NISAR_L2_GUNW_V1"
+  }
+ ],
+ "summary": "6 new acquisitions since the fits: Sentinel-1 029A: 2 (after 20261110); Sentinel-1 007D: 1 (after 20261115); NISAR: 3 new pairs. Not fitted yet."
 }
